@@ -19,3 +19,8 @@
 - `npm test`
 - `npm run build`
 - `docker compose up -d`
+
+## Verwaltungsschutz (K10)
+
+- Für den Verwaltungsbereich gibt es genau eine zentrale Prüffunktion: `requireRole` in `/home/runner/work/mensaplan-prototyp/mensaplan-prototyp/src/lib/auth.ts`.
+- Jede Seite unter `/verwaltung` und jede Serverfunktion dieses Bereichs ruft diese Prüffunktion serverseitig auf.
