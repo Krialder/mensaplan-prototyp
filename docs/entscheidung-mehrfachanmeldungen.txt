@@ -1,0 +1,39 @@
+K02: Schutz vor Mehrfachanmeldungen
+
+Entscheidung
+Der Browser erhält bei der ersten Anmeldung einen Cookie mit einer
+zufälligen Kennung. Mit dieser Kennung kann sich derselbe Gast pro Tag
+höchstens für ein Gericht anmelden.
+
+Begründung
+Der Cookie ermöglicht einen einfachen Schutz vor versehentlichen
+Doppelanmeldungen, ohne für den Prototyp eine Benutzerverwaltung oder
+eine Kontenverwaltung aufzubauen. Damit bleibt die Voranmeldung
+einfach nutzbar und der Aufwand für den Demonstrator gering.
+
+Die Zahlen aus den Voranmeldungen sind eine Schätzung für die Küche
+und keine Reservierung.
+
+Grenzen
+Wer den Cookie löscht, einen neuen Browser verwendet oder ein anderes
+Gerät benutzt, kann sich noch einmal anmelden. Das ist eine bekannte
+Umgehung und wird bei der Vorführung offen erklärt.
+
+Es gibt daher keine belastbare Nachverfolgung einzelner Gäste und kein
+garantierter Schutz vor absichtlichen Mehrfachanmeldungen. Auch die
+gezählte Anmeldung kann sich deshalb von einer tatsächlichen Reservierung
+oder Teilnahme unterscheiden.
+
+Umsetzung und Erweiterung
+Die Voranmeldung speichert die zufällige Kennung aus dem Cookie mit der
+Anmeldung ab. Die Datenbank verhindert für dieselbe Kennung und denselben
+Tag höchstens eine Anmeldung für dasselbe Gericht.
+
+Der Cookie darf nur vom Server gesetzt und gelesen werden. Wird die
+Kennung beim Löschen des Cookies oder beim Wechsel des Geräts erneuert,
+gilt sie als neuer Gast.
+
+Kommen später Konten dazu, erhält die Voranmeldung eine zusätzliche
+Spalte für die Nutzer-ID. Die bisherige Kennung bleibt für Gäste ohne
+Konto bestehen. Die zentrale Gast-Identifikation kann dann je nach
+Anmeldung entweder die Nutzer-ID oder die Cookie-Kennung liefern.
