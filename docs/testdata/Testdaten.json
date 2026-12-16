@@ -2,7 +2,7 @@
   "gerichte": [
     {
       "id": "G01",
-      "name": "Gemse-Curry mit Basmatireis",
+      "name": "GemÂse-Curry mit Basmatireis",
       "kategorie": "Vegan",
       "zutaten": [
         { "name": "Basmatireis (trocken)", "menge": 80, "einheit": "g" },
@@ -17,13 +17,13 @@
     },
     {
       "id": "G02",
-      "name": "šberbackene K„sesp„tzle mit R”stzwiebeln",
+      "name": "Å¡berbackene Kâ€sespâ€tzle mit Râ€stzwiebeln",
       "kategorie": "Vegetarisch",
       "zutaten": [
-        { "name": "Sp„tzle (frisch)", "menge": 220, "einheit": "g" },
-        { "name": "Bergk„se (gerieben)", "menge": 60, "einheit": "g" },
+        { "name": "Spâ€tzle (frisch)", "menge": 220, "einheit": "g" },
+        { "name": "Bergkâ€se (gerieben)", "menge": 60, "einheit": "g" },
         { "name": "Sahne", "menge": 50, "einheit": "g" },
-        { "name": "R”stzwiebeln", "menge": 20, "einheit": "g" },
+        { "name": "Râ€stzwiebeln", "menge": 20, "einheit": "g" },
         { "name": "Butter", "menge": 10, "einheit": "g" }
       ],
       "erwartete_allergene": ["Gluten (Weizen)", "Eier", "Milch / Laktose"],
@@ -31,18 +31,18 @@
     },
     {
       "id": "G03",
-      "name": "H„hnchenschnitzel mit Kartoffelsalat",
+      "name": "Hâ€hnchenschnitzel mit Kartoffelsalat",
       "kategorie": "Fleisch",
       "zutaten": [
-        { "name": "H„hnchenbrustfilet", "menge": 140, "einheit": "g" },
-        { "name": "Hhnerei", "menge": 1, "einheit": "Stck" },
+        { "name": "Hâ€hnchenbrustfilet", "menge": 140, "einheit": "g" },
+        { "name": "HÂhnerei", "menge": 1, "einheit": "StÂck" },
         { "name": "Paniermehl (Weizen)", "menge": 30, "einheit": "g" },
         { "name": "Kartoffeln (festkochend)", "menge": 200, "einheit": "g" },
         { "name": "Senf (mittelscharf)", "menge": 15, "einheit": "g" },
-        { "name": "Raps”l", "menge": 20, "einheit": "g" }
+        { "name": "Rapsâ€l", "menge": 20, "einheit": "g" }
       ],
       "erwartete_allergene": ["Gluten (Weizen)", "Eier", "Senf"],
-      "hinweis": "Sonderfall: Zutat in 'Stck' (Ei) statt in Gramm + mehrere Allergene"
+      "hinweis": "Sonderfall: Zutat in 'StÂck' (Ei) statt in Gramm + mehrere Allergene"
     },
     {
       "id": "G04",
@@ -79,10 +79,10 @@
         { "name": "Vollkornreis (trocken)", "menge": 80, "einheit": "g" },
         { "name": "Erdnussmus", "menge": 25, "einheit": "g" },
         { "name": "Sojasauce", "menge": 15, "einheit": "g" },
-        { "name": "Sesam”l", "menge": 8, "einheit": "g" },
+        { "name": "Sesamâ€l", "menge": 8, "einheit": "g" },
         { "name": "Zuckerschoten", "menge": 70, "einheit": "g" }
       ],
-      "erwartete_allergene": ["Soja", "Erdnsse", "Sesam", "Gluten (Weizen)"]
+      "erwartete_allergene": ["Soja", "ErdnÂsse", "Sesam", "Gluten (Weizen)"]
     }
   ],
   "wochenspeiseplan": [
