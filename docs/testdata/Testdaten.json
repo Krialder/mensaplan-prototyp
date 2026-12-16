@@ -22,7 +22,7 @@
       "zutaten": [
         { "name": "Spätzle (frisch)", "menge": 220, "einheit": "g" },
         { "name": "Bergkäse (gerieben)", "menge": 60, "einheit": "g" },
-        { "name": "Sahne", "menge": 50, "einheit": "g" },
+        { "name": "Sahne", "menge": 50, "einheit": "ml" },
         { "name": "Röstzwiebeln", "menge": 20, "einheit": "g" },
         { "name": "Butter", "menge": 10, "einheit": "g" }
       ],
@@ -39,7 +39,7 @@
         { "name": "Paniermehl (Weizen)", "menge": 30, "einheit": "g" },
         { "name": "Kartoffeln (festkochend)", "menge": 200, "einheit": "g" },
         { "name": "Senf (mittelscharf)", "menge": 15, "einheit": "g" },
-        { "name": "Rapsöl", "menge": 20, "einheit": "g" }
+        { "name": "Rapsöl", "menge": 20, "einheit": "ml" }
       ],
       "erwartete_allergene": ["Gluten (Weizen)", "Eier", "Senf"],
       "hinweis": "Sonderfall: Zutat in 'Stück' (Ei) statt in Gramm + mehrere Allergene"
@@ -64,7 +64,7 @@
       "zutaten": [
         { "name": "Seelachsfilet", "menge": 150, "einheit": "g" },
         { "name": "Salzkartoffeln", "menge": 220, "einheit": "g" },
-        { "name": "Sahne", "menge": 60, "einheit": "g" },
+        { "name": "Sahne", "menge": 60, "einheit": "ml" },
         { "name": "Senf", "menge": 12, "einheit": "g" },
         { "name": "Dill (frisch)", "menge": 5, "einheit": "g" }
       ],
@@ -77,9 +77,9 @@
       "zutaten": [
         { "name": "Naturtofu", "menge": 120, "einheit": "g" },
         { "name": "Vollkornreis (trocken)", "menge": 80, "einheit": "g" },
-        { "name": "Erdnussmus", "menge": 25, "einheit": "g" },
-        { "name": "Sojasauce", "menge": 15, "einheit": "g" },
-        { "name": "Sesamöl", "menge": 8, "einheit": "g" },
+        { "name": "Erdnussmus", "menge": 25, "einheit": "ml" },
+        { "name": "Sojasauce", "menge": 15, "einheit": "ml" },
+        { "name": "Sesamöl", "menge": 8, "einheit": "ml" },
         { "name": "Zuckerschoten", "menge": 70, "einheit": "g" }
       ],
       "erwartete_allergene": ["Soja", "Erdnüsse", "Sesam", "Gluten (Weizen)"]
@@ -92,7 +92,7 @@
         { "name": "Tortellini (Spinat-Ricotta)", "menge": 200, "einheit": "g" },
         { "name": "Passierte Tomaten", "menge": 120, "einheit": "g" },
         { "name": "Parmesan (gerieben)", "menge": 20, "einheit": "g" },
-        { "name": "Olivenöl", "menge": 10, "einheit": "g" }
+        { "name": "Olivenöl", "menge": 10, "einheit": "ml" }
       ],
       "erwartete_allergene": ["Gluten (Weizen)", "Eier", "Milch / Laktose"]
     },
@@ -103,7 +103,7 @@
       "zutaten": [
         { "name": "Kartoffeln (festkochend)", "menge": 250, "einheit": "g" },
         { "name": "Speisequark (Magerstufe)", "menge": 150, "einheit": "g" },
-        { "name": "Leinöl", "menge": 15, "einheit": "g" },
+        { "name": "Leinöl", "menge": 15, "einheit": "ml" },
         { "name": "Schnittlauch (frisch)", "menge": 10, "einheit": "g" }
       ],
       "erwartete_allergene": ["Milch / Laktose"]
@@ -116,7 +116,7 @@
         { "name": "Lasagneplatten (Hartweizen)", "menge": 90, "einheit": "g" },
         { "name": "Zucchini", "menge": 80, "einheit": "g" },
         { "name": "Passierte Tomaten", "menge": 120, "einheit": "g" },
-        { "name": "Milch", "menge": 100, "einheit": "g" },
+        { "name": "Milch", "menge": 100, "einheit": "ml" },
         { "name": "Gouda (gerieben)", "menge": 40, "einheit": "g" },
         { "name": "Weizenmehl", "menge": 10, "einheit": "g" },
         { "name": "Butter", "menge": 10, "einheit": "g" }
