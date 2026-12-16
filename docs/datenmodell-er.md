@@ -69,6 +69,8 @@ Zusätzliche Datenbank-Constraints (außerhalb der Mermaid-ER-Syntax):
 - `ZUTAT_ALLERGEN`: Primärschlüssel aus (`zutat_id`, `allergen_id`)
 - `SPEISEPLAN_EINTRAG`: Unique (`speiseplan_id`, `tag`, `rezept_id`)
 - `VORANMELDUNG`: Unique (`kennung`, `tag`)
+- `VORANMELDUNG`: (`speiseplan_eintrag_id`, `tag`) referenziert
+  (`SPEISEPLAN_EINTRAG.id`, `SPEISEPLAN_EINTRAG.tag`) als Composite-Fremdschlüssel
 
 ## Beispiel: Gericht G03 passt vollständig ins Modell
 

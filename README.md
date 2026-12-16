@@ -1,5 +1,19 @@
 This is the Mensaplan prototype, built with Next.js and TypeScript.
 
+## Database
+
+PostgreSQL is provided by Docker Compose:
+
+```bash
+docker compose up -d
+npm run db:setup
+```
+
+`npm run db:migrate` applies migrations to an empty or existing database.
+`npm run db:seed` adds the six example dishes, all 14 allergens, and a released
+plan for the current week. Both database commands are idempotent.
+The week is calculated in `BUSINESS_TIME_ZONE` (default: `Europe/Berlin`).
+
 ## Getting Started
 
 First, run the development server:
