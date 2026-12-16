@@ -1,0 +1,125 @@
+{
+  "gerichte": [
+    {
+      "id": "G01",
+      "name": "GemÅse-Curry mit Basmatireis",
+      "kategorie": "Vegan",
+      "zutaten": [
+        { "name": "Basmatireis (trocken)", "menge": 80, "einheit": "g" },
+        { "name": "Kokosmilch", "menge": 120, "einheit": "g" },
+        { "name": "Kichererbsen (gegart)", "menge": 70, "einheit": "g" },
+        { "name": "Paprika", "menge": 60, "einheit": "g" },
+        { "name": "Brokkoli", "menge": 80, "einheit": "g" },
+        { "name": "Currypaste", "menge": 10, "einheit": "g" }
+      ],
+      "erwartete_allergene": [],
+      "hinweis": "Sonderfall: Gericht komplett ohne deklarationspflichtige Allergene"
+    },
+    {
+      "id": "G02",
+      "name": "öberbackene KÑsespÑtzle mit Rîstzwiebeln",
+      "kategorie": "Vegetarisch",
+      "zutaten": [
+        { "name": "SpÑtzle (frisch)", "menge": 220, "einheit": "g" },
+        { "name": "BergkÑse (gerieben)", "menge": 60, "einheit": "g" },
+        { "name": "Sahne", "menge": 50, "einheit": "g" },
+        { "name": "Rîstzwiebeln", "menge": 20, "einheit": "g" },
+        { "name": "Butter", "menge": 10, "einheit": "g" }
+      ],
+      "erwartete_allergene": ["Gluten (Weizen)", "Eier", "Milch / Laktose"],
+      "hinweis": "Sonderfall: Gericht mit mehreren Allergenen"
+    },
+    {
+      "id": "G03",
+      "name": "HÑhnchenschnitzel mit Kartoffelsalat",
+      "kategorie": "Fleisch",
+      "zutaten": [
+        { "name": "HÑhnchenbrustfilet", "menge": 140, "einheit": "g" },
+        { "name": "HÅhnerei", "menge": 1, "einheit": "StÅck" },
+        { "name": "Paniermehl (Weizen)", "menge": 30, "einheit": "g" },
+        { "name": "Kartoffeln (festkochend)", "menge": 200, "einheit": "g" },
+        { "name": "Senf (mittelscharf)", "menge": 15, "einheit": "g" },
+        { "name": "Rapsîl", "menge": 20, "einheit": "g" }
+      ],
+      "erwartete_allergene": ["Gluten (Weizen)", "Eier", "Senf"],
+      "hinweis": "Sonderfall: Zutat in 'StÅck' (Ei) statt in Gramm + mehrere Allergene"
+    },
+    {
+      "id": "G04",
+      "name": "Spaghetti Bolognese",
+      "kategorie": "Fleisch",
+      "zutaten": [
+        { "name": "Spaghetti (Hartweizen)", "menge": 110, "einheit": "g" },
+        { "name": "Rinderhackfleisch", "menge": 100, "einheit": "g" },
+        { "name": "Passierte Tomaten", "menge": 130, "einheit": "g" },
+        { "name": "Staudensellerie", "menge": 25, "einheit": "g" },
+        { "name": "Karotten", "menge": 30, "einheit": "g" }
+      ],
+      "erwartete_allergene": ["Gluten (Weizen)", "Sellerie"]
+    },
+    {
+      "id": "G05",
+      "name": "Seelachsfilet in Senf-Dill-Sauce mit Salzkartoffeln",
+      "kategorie": "Fisch",
+      "zutaten": [
+        { "name": "Seelachsfilet", "menge": 150, "einheit": "g" },
+        { "name": "Salzkartoffeln", "menge": 220, "einheit": "g" },
+        { "name": "Sahne", "menge": 60, "einheit": "g" },
+        { "name": "Senf", "menge": 12, "einheit": "g" },
+        { "name": "Dill (frisch)", "menge": 5, "einheit": "g" }
+      ],
+      "erwartete_allergene": ["Fisch", "Milch / Laktose", "Senf"]
+    },
+    {
+      "id": "G06",
+      "name": "Erdnuss-Tofu-Pfanne mit Vollkornreis",
+      "kategorie": "Vegan",
+      "zutaten": [
+        { "name": "Naturtofu", "menge": 120, "einheit": "g" },
+        { "name": "Vollkornreis (trocken)", "menge": 80, "einheit": "g" },
+        { "name": "Erdnussmus", "menge": 25, "einheit": "g" },
+        { "name": "Sojasauce", "menge": 15, "einheit": "g" },
+        { "name": "Sesamîl", "menge": 8, "einheit": "g" },
+        { "name": "Zuckerschoten", "menge": 70, "einheit": "g" }
+      ],
+      "erwartete_allergene": ["Soja", "ErdnÅsse", "Sesam", "Gluten (Weizen)"]
+    }
+  ],
+  "wochenspeiseplan": [
+    {
+      "wochentag": "Montag",
+      "angebot": [
+        { "gericht_id": "G01", "geplante_portionen": 180 },
+        { "gericht_id": "G04", "geplante_portionen": 240 }
+      ]
+    },
+    {
+      "wochentag": "Dienstag",
+      "angebot": [
+        { "gericht_id": "G02", "geplante_portionen": 210 },
+        { "gericht_id": "G05", "geplante_portionen": 150 }
+      ]
+    },
+    {
+      "wochentag": "Mittwoch",
+      "angebot": [
+        { "gericht_id": "G06", "geplante_portionen": 160 },
+        { "gericht_id": "G03", "geplante_portionen": 260 }
+      ]
+    },
+    {
+      "wochentag": "Donnerstag",
+      "angebot": [
+        { "gericht_id": "G01", "geplante_portionen": 170 },
+        { "gericht_id": "G02", "geplante_portionen": 200 }
+      ]
+    },
+    {
+      "wochentag": "Freitag",
+      "angebot": [
+        { "gericht_id": "G05", "geplante_portionen": 190 },
+        { "gericht_id": "G04", "geplante_portionen": 220 }
+      ]
+    }
+  ]
+}
