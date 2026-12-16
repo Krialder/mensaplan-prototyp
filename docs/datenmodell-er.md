@@ -20,17 +20,15 @@ erDiagram
     }
 
     REZEPT_ZUTAT {
-        uuid rezept_id FK
-        uuid zutat_id FK
+        uuid rezept_id PK, FK
+        uuid zutat_id PK, FK
         decimal menge
-        string menge_einheit_snapshot "= ZUTAT.einheit"
-        PK rezept_id,zutat_id
+        string menge_einheit_snapshot
     }
 
     ZUTAT_ALLERGEN {
-        uuid zutat_id FK
-        uuid allergen_id FK
-        PK zutat_id,allergen_id
+        uuid zutat_id PK, FK
+        uuid allergen_id PK, FK
     }
 
     SPEISEPLAN {
@@ -46,7 +44,6 @@ erDiagram
         uuid rezept_id FK
         date tag
         int geplante_portionen
-        UK speiseplan_id,tag,rezept_id
     }
 
     VORANMELDUNG {
@@ -55,7 +52,6 @@ erDiagram
         string kennung "Cookie-Kennung"
         date tag
         timestamp erstellt_am
-        UK kennung,tag
     }
 
     REZEPT ||--|{ REZEPT_ZUTAT : hat
@@ -66,6 +62,13 @@ erDiagram
     REZEPT ||--o{ SPEISEPLAN_EINTRAG : wird_geplant
     SPEISEPLAN_EINTRAG ||--o{ VORANMELDUNG : hat
 ```
+
+Zusätzliche Datenbank-Constraints (außerhalb der Mermaid-ER-Syntax):
+
+- `REZEPT_ZUTAT`: Primärschlüssel aus (`rezept_id`, `zutat_id`)
+- `ZUTAT_ALLERGEN`: Primärschlüssel aus (`zutat_id`, `allergen_id`)
+- `SPEISEPLAN_EINTRAG`: Unique (`speiseplan_id`, `tag`, `rezept_id`)
+- `VORANMELDUNG`: Unique (`kennung`, `tag`)
 
 ## Beispiel: Gericht G03 passt vollständig ins Modell
 
