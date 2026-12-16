@@ -1,0 +1,41 @@
+K01: Zugriff für das Mensapersonal
+
+Entscheidung
+Für den Prototyp meldet sich das Mensapersonal mit einem gemeinsamen
+Passwort an. Nach erfolgreicher Anmeldung erhält es Zugriff auf den
+Verwaltungsbereich mit der einzigen Berechtigung „Personal“. Das genügt
+für die Vorführung und vermeidet den Aufwand einer Benutzerverwaltung.
+Persönliche Konten und weitere Rollen aus dem Antrag vom 18.11. werden
+noch nicht umgesetzt.
+
+Grenzen
+Alle teilen dieselben Rechte; einzelne Personen und ihre Änderungen sind
+nicht nachvollziehbar. Einzelne Zugänge lassen sich nicht sperren: Wird
+das Passwort bekannt, muss es für alle geändert werden. Der Zugang ist
+deshalb nur eine Lösung für den Prototyp, keine persönliche
+Zugriffskontrolle oder belastbare Änderungsprotokollierung.
+
+Umsetzung und Erweiterung
+Das gemeinsame Passwort wird serverseitig aus einer geheimen
+Konfiguration gelesen, nicht im Quellcode abgelegt. Nach dem Login
+weist eine geschützte Sitzung den Personalzugang nach. Jede geschützte
+Seite und jede Serverfunktion prüft den Zugang serverseitig; eine
+Weiterleitung oder ausgeblendete Schaltfläche allein schützt nicht.
+
+Dafür gibt es eine zentrale Funktion, die die Sitzung prüft, die
+angemeldete Identität bestimmt und die für die Aktion benötigte Rolle
+verlangt. Bis persönliche Konten existieren, liefert sie nur einen
+gemeinsamen Personalzugang und prüft auf „Personal“; sie behauptet
+keine persönliche Identität. Fehlende oder unzureichende Berechtigungen
+werden abgewiesen.
+
+Später können Benutzertabellen, Rollen und Rollenzuordnungen ergänzt
+und persönliche Anmeldungen eingeführt werden. Die zentrale Prüfung
+liest dann die Benutzer-ID und Rollen aus der geprüften Sitzung und
+den zugehörigen Daten, statt den gemeinsamen Zugang anzunehmen.
+Geschützte Aufrufe verwenden weiterhin diese Funktion mit der benötigten
+Rolle; Rollen und Rechte werden dort angepasst. Eine Zuordnung von
+Änderungen zu Personen erfordert zusätzlich eine eigene
+Änderungsprotokollierung.
+
+Die Implementierung des Logins und ihrer Tests folgt in K10.
