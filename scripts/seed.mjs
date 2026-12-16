@@ -100,10 +100,27 @@ const dishes = [
   },
 ];
 
-function currentWeek() {
-  const today = new Date();
+function currentWeek(
+  now = new Date(),
+  timeZone = process.env.BUSINESS_TIME_ZONE ?? "Europe/Berlin",
+) {
+  const parts = new Intl.DateTimeFormat("en-CA", {
+    timeZone,
+    year: "numeric",
+    month: "2-digit",
+    day: "2-digit",
+  }).formatToParts(now);
+  const values = Object.fromEntries(
+    parts
+      .filter((part) => part.type !== "literal")
+      .map((part) => [part.type, part.value]),
+  );
   const monday = new Date(
-    Date.UTC(today.getUTCFullYear(), today.getUTCMonth(), today.getUTCDate()),
+    Date.UTC(
+      Number(values.year),
+      Number(values.month) - 1,
+      Number(values.day),
+    ),
   );
   const day = monday.getUTCDay();
   monday.setUTCDate(monday.getUTCDate() - (day === 0 ? 6 : day - 1));
@@ -186,11 +203,6 @@ try {
   );
   const planId = plan.rows[0].id;
 
-  await client.query(
-    "DELETE FROM speiseplan_eintrag WHERE speiseplan_id = $1",
-    [planId],
-  );
-
   const monday = new Date(`${gueltigAb}T00:00:00Z`);
   const offers = [
     [0, "G01", 180],
@@ -205,15 +217,17 @@ try {
     [4, "G04", 220],
   ];
 
+  const entryIds = [];
   for (const [dayOffset, recipeCode, portions] of offers) {
     const day = new Date(monday);
     day.setUTCDate(day.getUTCDate() + dayOffset);
-    await client.query(
+    const entry = await client.query(
       `INSERT INTO speiseplan_eintrag
          (speiseplan_id, rezept_id, tag, geplante_portionen)
        SELECT $1, id, $2, $3 FROM rezept WHERE code = $4
        ON CONFLICT (speiseplan_id, tag, rezept_id) DO UPDATE
-       SET geplante_portionen = EXCLUDED.geplante_portionen`,
+       SET geplante_portionen = EXCLUDED.geplante_portionen
+       RETURNING id`,
       [
         planId,
         day.toISOString().slice(0, 10),
@@ -221,7 +235,20 @@ try {
         recipeCode,
       ],
     );
+    entryIds.push(entry.rows[0].id);
   }
+
+  await client.query(
+    `DELETE FROM speiseplan_eintrag AS entry
+     WHERE entry.speiseplan_id = $1
+       AND NOT (entry.id = ANY($2::uuid[]))
+       AND NOT EXISTS (
+         SELECT 1
+         FROM voranmeldung AS registration
+         WHERE registration.speiseplan_eintrag_id = entry.id
+       )`,
+    [planId, entryIds],
+  );
 
   await client.query("COMMIT");
   console.log(

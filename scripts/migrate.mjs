@@ -17,6 +17,10 @@ const client = new Client({ connectionString: databaseUrl });
 
 await client.connect();
 try {
+  await client.query(
+    "SELECT pg_advisory_lock(hashtext('mensaplan-migrations'))",
+  );
+
   await client.query(`
     CREATE TABLE IF NOT EXISTS schema_migrations (
       name text PRIMARY KEY,
@@ -55,5 +59,8 @@ try {
     }
   }
 } finally {
+  await client.query(
+    "SELECT pg_advisory_unlock(hashtext('mensaplan-migrations'))",
+  );
   await client.end();
 }

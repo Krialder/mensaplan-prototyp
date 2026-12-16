@@ -43,3 +43,23 @@ test("seed contains six dishes, 14 allergens, and a released current-week plan",
     assert.match(seed, new RegExp(`code: "${code}"`));
   }
 });
+
+test("seed preserves registrations and reconciles only unreferenced stale entries", async () => {
+  const seed = await readFile("scripts/seed.mjs", "utf8");
+  assert.doesNotMatch(seed, /DELETE FROM speiseplan_eintrag WHERE speiseplan_id/);
+  assert.match(seed, /NOT EXISTS[\s\S]*voranmeldung/);
+  assert.match(seed, /entry\.id = ANY\(\$2::uuid\[\]\)/);
+});
+
+test("migration runner is serialized with a PostgreSQL advisory lock", async () => {
+  const migration = await readFile("scripts/migrate.mjs", "utf8");
+  assert.match(migration, /pg_advisory_lock/);
+  assert.match(migration, /pg_advisory_unlock/);
+});
+
+test("current week uses an explicitly configured business timezone", async () => {
+  const seed = await readFile("scripts/seed.mjs", "utf8");
+  assert.match(seed, /BUSINESS_TIME_ZONE/);
+  assert.match(seed, /Europe\/Berlin/);
+  assert.match(seed, /Intl\.DateTimeFormat/);
+});
