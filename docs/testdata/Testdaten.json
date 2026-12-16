@@ -2,7 +2,7 @@
   "gerichte": [
     {
       "id": "G01",
-      "name": "Gemse-Curry mit Basmatireis",
+      "name": "Gemüse-Curry mit Basmatireis",
       "kategorie": "Vegan",
       "zutaten": [
         { "name": "Basmatireis (trocken)", "menge": 80, "einheit": "g" },
@@ -17,13 +17,13 @@
     },
     {
       "id": "G02",
-      "name": "šberbackene K„sesp„tzle mit R”stzwiebeln",
+      "name": "Überbackene Käsespätzle mit Röstzwiebeln",
       "kategorie": "Vegetarisch",
       "zutaten": [
-        { "name": "Sp„tzle (frisch)", "menge": 220, "einheit": "g" },
-        { "name": "Bergk„se (gerieben)", "menge": 60, "einheit": "g" },
+        { "name": "Spätzle (frisch)", "menge": 220, "einheit": "g" },
+        { "name": "Bergkäse (gerieben)", "menge": 60, "einheit": "g" },
         { "name": "Sahne", "menge": 50, "einheit": "g" },
-        { "name": "R”stzwiebeln", "menge": 20, "einheit": "g" },
+        { "name": "Röstzwiebeln", "menge": 20, "einheit": "g" },
         { "name": "Butter", "menge": 10, "einheit": "g" }
       ],
       "erwartete_allergene": ["Gluten (Weizen)", "Eier", "Milch / Laktose"],
@@ -31,18 +31,18 @@
     },
     {
       "id": "G03",
-      "name": "H„hnchenschnitzel mit Kartoffelsalat",
+      "name": "Hähnchenschnitzel mit Kartoffelsalat",
       "kategorie": "Fleisch",
       "zutaten": [
-        { "name": "H„hnchenbrustfilet", "menge": 140, "einheit": "g" },
-        { "name": "Hhnerei", "menge": 1, "einheit": "Stck" },
+        { "name": "Hähnchenbrustfilet", "menge": 140, "einheit": "g" },
+        { "name": "Hühnerei", "menge": 1, "einheit": "Stück" },
         { "name": "Paniermehl (Weizen)", "menge": 30, "einheit": "g" },
         { "name": "Kartoffeln (festkochend)", "menge": 200, "einheit": "g" },
         { "name": "Senf (mittelscharf)", "menge": 15, "einheit": "g" },
-        { "name": "Raps”l", "menge": 20, "einheit": "g" }
+        { "name": "Rapsöl", "menge": 20, "einheit": "g" }
       ],
       "erwartete_allergene": ["Gluten (Weizen)", "Eier", "Senf"],
-      "hinweis": "Sonderfall: Zutat in 'Stck' (Ei) statt in Gramm + mehrere Allergene"
+      "hinweis": "Sonderfall: Zutat in 'Stück' (Ei) statt in Gramm + mehrere Allergene"
     },
     {
       "id": "G04",
@@ -79,10 +79,62 @@
         { "name": "Vollkornreis (trocken)", "menge": 80, "einheit": "g" },
         { "name": "Erdnussmus", "menge": 25, "einheit": "g" },
         { "name": "Sojasauce", "menge": 15, "einheit": "g" },
-        { "name": "Sesam”l", "menge": 8, "einheit": "g" },
+        { "name": "Sesamöl", "menge": 8, "einheit": "g" },
         { "name": "Zuckerschoten", "menge": 70, "einheit": "g" }
       ],
-      "erwartete_allergene": ["Soja", "Erdnsse", "Sesam", "Gluten (Weizen)"]
+      "erwartete_allergene": ["Soja", "Erdnüsse", "Sesam", "Gluten (Weizen)"]
+    },
+    {
+      "id": "G07",
+      "name": "Spinat-Ricotta-Tortellini in Tomatensauce",
+      "kategorie": "Vegetarisch",
+      "zutaten": [
+        { "name": "Tortellini (Spinat-Ricotta)", "menge": 200, "einheit": "g" },
+        { "name": "Passierte Tomaten", "menge": 120, "einheit": "g" },
+        { "name": "Parmesan (gerieben)", "menge": 20, "einheit": "g" },
+        { "name": "Olivenöl", "menge": 10, "einheit": "g" }
+      ],
+      "erwartete_allergene": ["Gluten (Weizen)", "Eier", "Milch / Laktose"]
+    },
+    {
+      "id": "G08",
+      "name": "Pellkartoffeln mit Kräuterquark und Leinöl",
+      "kategorie": "Vegetarisch",
+      "zutaten": [
+        { "name": "Kartoffeln (festkochend)", "menge": 250, "einheit": "g" },
+        { "name": "Speisequark (Magerstufe)", "menge": 150, "einheit": "g" },
+        { "name": "Leinöl", "menge": 15, "einheit": "g" },
+        { "name": "Schnittlauch (frisch)", "menge": 10, "einheit": "g" }
+      ],
+      "erwartete_allergene": ["Milch / Laktose"]
+    },
+    {
+      "id": "G09",
+      "name": "Gemüselasagne mit Béchamelsauce",
+      "kategorie": "Vegetarisch",
+      "zutaten": [
+        { "name": "Lasagneplatten (Hartweizen)", "menge": 90, "einheit": "g" },
+        { "name": "Zucchini", "menge": 80, "einheit": "g" },
+        { "name": "Passierte Tomaten", "menge": 120, "einheit": "g" },
+        { "name": "Milch", "menge": 100, "einheit": "g" },
+        { "name": "Gouda (gerieben)", "menge": 40, "einheit": "g" },
+        { "name": "Weizenmehl", "menge": 10, "einheit": "g" },
+        { "name": "Butter", "menge": 10, "einheit": "g" }
+      ],
+      "erwartete_allergene": ["Gluten (Weizen)", "Milch / Laktose"]
+    },
+    {
+      "id": "G10",
+      "name": "Kartoffelpuffer mit Apfelmus",
+      "kategorie": "Vegetarisch",
+      "zutaten": [
+        { "name": "Kartoffeln (mehligkochend)", "menge": 240, "einheit": "g" },
+        { "name": "Hühnerei", "menge": 1, "einheit": "Stück" },
+        { "name": "Weizenmehl", "menge": 20, "einheit": "g" },
+        { "name": "Apfelmus", "menge": 120, "einheit": "g" },
+        { "name": "Rapsöl", "menge": 25, "einheit": "g" }
+      ],
+      "erwartete_allergene": ["Gluten (Weizen)", "Eier"]
     }
   ],
   "wochenspeiseplan": [
@@ -90,12 +142,14 @@
       "wochentag": "Montag",
       "angebot": [
         { "gericht_id": "G01", "geplante_portionen": 180 },
+        { "gericht_id": "G07", "geplante_portionen": 160 },
         { "gericht_id": "G04", "geplante_portionen": 240 }
       ]
     },
     {
       "wochentag": "Dienstag",
       "angebot": [
+        { "gericht_id": "G06", "geplante_portionen": 150 },
         { "gericht_id": "G02", "geplante_portionen": 210 },
         { "gericht_id": "G05", "geplante_portionen": 150 }
       ]
@@ -103,22 +157,25 @@
     {
       "wochentag": "Mittwoch",
       "angebot": [
-        { "gericht_id": "G06", "geplante_portionen": 160 },
+        { "gericht_id": "G01", "geplante_portionen": 160 },
+        { "gericht_id": "G08", "geplante_portionen": 170 },
         { "gericht_id": "G03", "geplante_portionen": 260 }
       ]
     },
     {
       "wochentag": "Donnerstag",
       "angebot": [
-        { "gericht_id": "G01", "geplante_portionen": 170 },
-        { "gericht_id": "G02", "geplante_portionen": 200 }
+        { "gericht_id": "G06", "geplante_portionen": 170 },
+        { "gericht_id": "G09", "geplante_portionen": 200 },
+        { "gericht_id": "G04", "geplante_portionen": 210 }
       ]
     },
     {
       "wochentag": "Freitag",
       "angebot": [
-        { "gericht_id": "G05", "geplante_portionen": 190 },
-        { "gericht_id": "G04", "geplante_portionen": 220 }
+        { "gericht_id": "G01", "geplante_portionen": 150 },
+        { "gericht_id": "G10", "geplante_portionen": 180 },
+        { "gericht_id": "G05", "geplante_portionen": 190 }
       ]
     }
   ]
