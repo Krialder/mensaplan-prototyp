@@ -36,7 +36,9 @@ This project uses [`next/font`](https://nextjs.org/docs/app/building-your-applic
 
 ## What is it about
 
-This Projekt is about ...
+This Projekt is existing for learning reasons all the content for this Projekt is most likely AI generated.
+This Projekt is about making a application for ordering lunch from the mensa at the Rki Bbw Kladow.
+A special function from this project is the checking of allergenes in the menus and order them.
 
 ## Learn More
 
