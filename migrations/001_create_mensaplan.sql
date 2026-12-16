@@ -61,7 +61,8 @@ CREATE TABLE IF NOT EXISTS speiseplan_eintrag (
   rezept_id uuid NOT NULL REFERENCES rezept(id) ON DELETE CASCADE,
   tag date NOT NULL,
   geplante_portionen integer NOT NULL,
-  UNIQUE (speiseplan_id, tag, rezept_id)
+  UNIQUE (speiseplan_id, tag, rezept_id),
+  UNIQUE (id, tag)
 );
 
 CREATE TABLE IF NOT EXISTS voranmeldung (
@@ -70,5 +71,8 @@ CREATE TABLE IF NOT EXISTS voranmeldung (
   kennung text NOT NULL,
   tag date NOT NULL,
   erstellt_am timestamp NOT NULL DEFAULT CURRENT_TIMESTAMP,
-  UNIQUE (kennung, tag)
+  UNIQUE (kennung, tag),
+  FOREIGN KEY (speiseplan_eintrag_id, tag)
+    REFERENCES speiseplan_eintrag(id, tag)
+    ON DELETE CASCADE
 );

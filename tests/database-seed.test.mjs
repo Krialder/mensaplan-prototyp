@@ -21,6 +21,24 @@ test("migration creates the K05 database model", async () => {
     assert.match(migration, new RegExp(`CREATE TABLE IF NOT EXISTS ${table}\\b`));
   }
   assert.match(migration, /UNIQUE \(kennung, tag\)/);
+  assert.match(migration, /UNIQUE \(id, tag\)/);
+  assert.match(
+    migration,
+    /FOREIGN KEY \(speiseplan_eintrag_id, tag\)[\s\S]*REFERENCES speiseplan_eintrag\(id, tag\)/,
+  );
+});
+
+test("follow-up migration normalizes mismatches and adds the composite foreign key", async () => {
+  const migration = await readFile(
+    "migrations/002_enforce_registration_entry_date.sql",
+    "utf8",
+  );
+  assert.match(migration, /SET tag = entry\.tag/);
+  assert.match(migration, /registration\.tag <> entry\.tag/);
+  assert.match(
+    migration,
+    /FOREIGN KEY \(speiseplan_eintrag_id, tag\)[\s\S]*REFERENCES speiseplan_eintrag\(id, tag\)/,
+  );
 });
 
 test("database setup script provides migration and seed commands", async () => {
